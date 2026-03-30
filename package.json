@@ -1,0 +1,23 @@
+{
+  "name": "mobula-skill",
+  "version": "1.0.0",
+  "description": "AI coding skill for Mobula API - real-time crypto data across 88+ blockchains",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MobulaFi/mobula-openclaw-skill.git"
+  },
+  "keywords": [
+    "solana",
+    "mobula",
+    "api",
+    "crypto",
+    "prices",
+    "wallet",
+    "portfolio",
+    "openclaw",
+    "ai-skill"
+  ],
+  "author": "Mobula",
+  "license": "MIT",
+  "homepage": "https://mobula.io"
+}
